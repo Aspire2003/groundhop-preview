@@ -623,6 +623,11 @@
    "venue": "Stadio di Cornaredo",
    "ground": "Stadio Cornaredo"
   },
+  "2260": {
+   "groundId": "osm-way-19839830",
+   "how": "manual",
+   "venue": "Stade Robert Bobin"
+  },
   "2322": {
    "groundId": "osm-way-160254549",
    "how": "name",
@@ -1141,11 +1146,22 @@
    "venue": "Cegeka Arena",
    "ground": "Cegeka Arena"
   },
+  "4590": {
+   "groundId": "osm-way-138266077",
+   "how": "name",
+   "venue": "Stade du Hainaut",
+   "ground": "Stade du Hainaut"
+  },
   "4600": {
    "groundId": "osm-relation-1642536",
    "how": "name",
    "venue": "Allianz Stadium",
    "ground": "Allianz Stadium"
+  },
+  "4617": {
+   "groundId": "osm-way-269095205",
+   "how": "manual",
+   "venue": "Stade de l'Abbé-Deschamps"
   },
   "4635": {
    "groundId": "osm-relation-3292282",
@@ -1221,6 +1237,12 @@
    "groundId": "osm-way-67657560",
    "how": "manual",
    "venue": "Mapei Stadium"
+  },
+  "5324": {
+   "groundId": "osm-way-202892016",
+   "how": "name",
+   "venue": "Allianz Riviera",
+   "ground": "Allianz Riviera"
   },
   "5725": {
    "groundId": "osm-way-27857254",
@@ -1370,6 +1392,12 @@
    "how": "manual",
    "venue": "Peninsula Stadium"
   },
+  "6499": {
+   "groundId": "osm-way-353267337",
+   "how": "name",
+   "venue": "Groupama Stadium",
+   "ground": "Groupama Stadium"
+  },
   "6614": {
    "groundId": "osm-way-172455934",
    "how": "manual",
@@ -1464,6 +1492,12 @@
    "groundId": "osm-way-521570813",
    "how": "manual",
    "venue": "The SMISA Stadium"
+  },
+  "6856": {
+   "groundId": "osm-way-378567153",
+   "how": "name",
+   "venue": "Stade Jean Bouin",
+   "ground": "Jean Bouin"
   },
   "6860": {
    "groundId": "osm-way-612667035",
@@ -1936,6 +1970,12 @@
    "groundId": "osm-relation-1932910",
    "how": "manual",
    "venue": "Friends Arena"
+  },
+  "10342": {
+   "groundId": "osm-way-268785933",
+   "how": "name",
+   "venue": "Stade Bollaert-Delelis",
+   "ground": "Stade Bollaert-Delelis"
   },
   "10343": {
    "groundId": "osm-way-83716777",
