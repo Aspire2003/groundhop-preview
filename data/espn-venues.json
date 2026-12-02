@@ -1342,6 +1342,12 @@
    "how": "manual",
    "venue": "The BBSP Stadium"
   },
+  "6307": {
+   "groundId": "osm-way-92350469",
+   "how": "name",
+   "venue": "Indodrill Stadium",
+   "ground": "Indodrill Stadium"
+  },
   "6394": {
    "groundId": "osm-way-1070637472",
    "how": "manual",
