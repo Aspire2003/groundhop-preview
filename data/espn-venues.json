@@ -765,6 +765,12 @@
    "venue": "Lyngby Stadion",
    "ground": "Lyngby Stadion"
   },
+  "2980": {
+   "groundId": "osm-relation-3856635",
+   "how": "name",
+   "venue": "Stade de la Meinau",
+   "ground": "Stade de la Meinau"
+  },
   "2981": {
    "groundId": "osm-way-268785935",
    "how": "name",
@@ -2018,6 +2024,12 @@
    "groundId": "osm-way-28537290",
    "how": "manual",
    "venue": "American Express Stadium"
+  },
+  "10379": {
+   "groundId": "osm-way-534217397",
+   "how": "name",
+   "venue": "Stadium Municipal de Toulouse",
+   "ground": "Stadium de Toulouse"
   },
   "10409": {
    "groundId": "osm-way-220569222",
