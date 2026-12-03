@@ -2823,6 +2823,12 @@
    "how": "name",
    "venue": "Stade Michel-Volnay",
    "ground": "Stade Michel Volnay"
+  },
+  "12041": {
+   "groundId": "osm-way-30477180",
+   "how": "name",
+   "venue": "Stade Léo-Lagrange",
+   "ground": "Stade Léo Lagrange"
   }
  }
 }
