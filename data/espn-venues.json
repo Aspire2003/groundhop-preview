@@ -1169,6 +1169,12 @@
    "how": "manual",
    "venue": "Stade de l'Abbé-Deschamps"
   },
+  "4618": {
+   "groundId": "osm-way-5184294",
+   "how": "name",
+   "venue": "Stade Francis-Le Blé",
+   "ground": "Stade Francis-Le Blé"
+  },
   "4635": {
    "groundId": "osm-relation-3292282",
    "how": "manual",
