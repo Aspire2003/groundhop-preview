@@ -1,7 +1,7 @@
 // Groundhop web app: works in the stadium without signal. The page itself is fetched fresh when
 // online (so a new version shows up) and falls back to the cached copy offline. The bundle (hashed
-// names) and fonts are cached on first use. 20261205124213 is replaced at build time.
-const CACHE = 'groundhop-20261205124213';
+// names) and fonts are cached on first use. 20261205150545 is replaced at build time.
+const CACHE = 'groundhop-20261205150545';
 // Match data files whose URL names their content (data/<name>.json?v=<hash>, src/data/files.web.ts):
 // the same URL is always the same bytes, so they are served straight from here without asking the
 // network, and kept across deploys -- a new build only downloads the files that really changed.
@@ -19,7 +19,7 @@ const OWN_LANG = LANG_CHUNKS[new URL(self.location.href).searchParams.get('lang'
 // The versioned data files the first screen needs (filled in at build time): kept at install, so the
 // next start reads them from here. The page usually fetched them moments ago, so this is mostly the
 // browser's HTTP cache answering. Best-effort: a file that fails is simply fetched on first use.
-const DATA = ["./data/web-snapshot.json?v=bce1e1af4526","./data/club-links.json?v=41c2e3e35f94","./data/club-names.json?v=525b59488efd","./data/club-crests.json?v=d4a078be9614","./data/team-grounds-openfootball.json?v=0b5e5d7fd791","./data/espn-venues.json?v=b48222ae72cd","./data/espn-season.json?v=cc6c09725a8e","./data/team-grounds-de.json?v=933bcbbc46d2","./data/rbfa-season.json?v=d84429a5dbb9","./data/af-index.json?v=da320fafc3d0","./data/af-overlay.json?v=a0ecf2c3380d","./data/crest-local.json?v=ab3160a412ea","./data/crest-af.json?v=52216a954c23"];
+const DATA = ["./data/web-snapshot.json?v=bce1e1af4526","./data/club-links.json?v=41c2e3e35f94","./data/club-names.json?v=525b59488efd","./data/club-crests.json?v=d4a078be9614","./data/team-grounds-openfootball.json?v=0b5e5d7fd791","./data/espn-venues.json?v=b48222ae72cd","./data/espn-season.json?v=d692b1fa9066","./data/team-grounds-de.json?v=933bcbbc46d2","./data/rbfa-season.json?v=d84429a5dbb9","./data/af-index.json?v=da320fafc3d0","./data/af-overlay.json?v=a0ecf2c3380d","./data/crest-local.json?v=ab3160a412ea","./data/crest-af.json?v=52216a954c23"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
