@@ -108,6 +108,11 @@
    "venue": "Prenton Park",
    "ground": "Prenton Park"
   },
+  "148": {
+   "groundId": "osm-way-152050533",
+   "how": "manual",
+   "venue": "STōK Cae Ras"
+  },
   "150": {
    "groundId": "osm-way-47484057",
    "how": "name",
@@ -207,6 +212,12 @@
    "venue": "Hillsborough",
    "ground": "Hillsborough Stadium"
   },
+  "190": {
+   "groundId": "osm-way-41438140",
+   "how": "name",
+   "venue": "Elland Road",
+   "ground": "Elland Road Stadium"
+  },
   "192": {
    "groundId": "osm-way-4830206",
    "how": "name",
@@ -248,6 +259,12 @@
    "how": "name",
    "venue": "Vicarage Road",
    "ground": "Vicarage Road Stadium"
+  },
+  "204": {
+   "groundId": "osm-way-26986235",
+   "how": "name",
+   "venue": "The Hawthorns",
+   "ground": "The Hawthorns"
   },
   "208": {
    "groundId": "osm-way-188698415",
@@ -344,6 +361,12 @@
    "how": "name",
    "venue": "Goodison Park",
    "ground": "Goodison Park"
+  },
+  "256": {
+   "groundId": "osm-way-4729749",
+   "how": "name",
+   "venue": "Toughsheet Community Stadium",
+   "ground": "Toughsheet Community Stadium"
   },
   "257": {
    "groundId": "osm-way-117953386",
@@ -1825,6 +1848,18 @@
    "how": "manual",
    "venue": "MHPArena"
   },
+  "9657": {
+   "groundId": "osm-way-731980938",
+   "how": "name",
+   "venue": "Bramall Lane",
+   "ground": "Bramall Lane"
+  },
+  "9658": {
+   "groundId": "osm-way-703196592",
+   "how": "name",
+   "venue": "Gtech Community Stadium",
+   "ground": "Gtech Community Stadium"
+  },
   "9659": {
    "groundId": "osm-way-8082830",
    "how": "name",
@@ -1951,6 +1986,12 @@
    "how": "name",
    "venue": "St. Andrew's Stadium",
    "ground": "St. Andrew's"
+  },
+  "10331": {
+   "groundId": "osm-way-704823227",
+   "how": "name",
+   "venue": "The Valley",
+   "ground": "The Valley"
   },
   "10332": {
    "groundId": "osm-way-554223290",
