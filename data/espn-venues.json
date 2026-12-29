@@ -2600,6 +2600,11 @@
    "how": "manual",
    "venue": "ARMCO Areana"
   },
+  "10865": {
+   "groundId": "osm-relation-1440621",
+   "how": "manual",
+   "venue": "Nya Parken"
+  },
   "10866": {
    "groundId": "osm-way-217861110",
    "how": "manual",
