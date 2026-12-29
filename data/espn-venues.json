@@ -662,6 +662,12 @@
    "how": "manual",
    "venue": "Stade Bonal"
   },
+  "2332": {
+   "groundId": "osm-way-28305037",
+   "how": "name",
+   "venue": "Stade du Moustoir - Yves Allainmat",
+   "ground": "Stade du Moustoir – Yves Allainmat"
+  },
   "2334": {
    "groundId": "osm-way-266223964",
    "how": "name",
@@ -1252,6 +1258,12 @@
    "how": "manual",
    "venue": "Cepheus Park Randers"
   },
+  "4947": {
+   "groundId": "osm-way-151494291",
+   "how": "name",
+   "venue": "Decathlon Arena - Stade Pierre-Mauroy",
+   "ground": "Decathlon Arena-Stade Pierre-Mauroy"
+  },
   "4957": {
    "groundId": "osm-way-133493605",
    "how": "name",
@@ -1278,6 +1290,12 @@
    "how": "name",
    "venue": "Allianz Riviera",
    "ground": "Allianz Riviera"
+  },
+  "5673": {
+   "groundId": "osm-relation-10213367",
+   "how": "name",
+   "venue": "Falcon Alkoholfri",
+   "ground": "Falcon alkoholfri Arena"
   },
   "5725": {
    "groundId": "osm-way-27857254",
@@ -1751,11 +1769,6 @@
    "how": "manual",
    "venue": "Instalaciones de Zubieta"
   },
-  "8701": {
-   "groundId": "osm-way-208235126",
-   "how": "manual",
-   "venue": "Stora Valla"
-  },
   "8842": {
    "groundId": "osm-way-908440531",
    "how": "manual",
@@ -2209,6 +2222,12 @@
    "how": "manual",
    "venue": "Riyadh Air Metropolitano"
   },
+  "10634": {
+   "groundId": "osm-way-59171758",
+   "how": "name",
+   "venue": "San Mamés",
+   "ground": "San Mames"
+  },
   "10635": {
    "groundId": "osm-way-93497207",
    "how": "name",
@@ -2632,12 +2651,6 @@
    "groundId": "osm-way-38051824",
    "how": "manual",
    "venue": "Boras Arena"
-  },
-  "10947": {
-   "groundId": "osm-relation-1326589",
-   "how": "name",
-   "venue": "Örjans Vall",
-   "ground": "Örjans vall"
   },
   "10948": {
    "groundId": "osm-way-204869221",
